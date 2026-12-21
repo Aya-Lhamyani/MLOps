@@ -1,0 +1,5 @@
+api/.env
+db.sqlite3
+.dart_tool/
+build/
+__pycache__/
